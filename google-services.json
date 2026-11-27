@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "603850666466",
+    "project_id": "pam-push---molocho-erick-dayan",
+    "storage_bucket": "pam-push---molocho-erick-dayan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603850666466:android:3ef74097aca19c12de49bb",
+        "android_client_info": {
+          "package_name": "pe.edu.pam.molocho.pushlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVLg19QW2S3V8Apih_9SiDkmyeDmXKEcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
